@@ -1,0 +1,11 @@
+{
+  "colete": {
+    "aço": 5,
+    "couro": 20,
+    "tecido": 18
+  },
+  "lockpick": {
+    "metal": 3,
+    "plastico": 2
+  }
+}
